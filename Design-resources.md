@@ -1,4 +1,4 @@
-Hub for documents that help the mechanical design process
+Documents that help the design process
 
 https://johnvneun.com/calc (drive train and general motor calculator, download the latest version)
 https://www.chiefdelphi.com/media/papers/download/4865 (Climber motor calculator)
