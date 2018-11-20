@@ -1,0 +1,1 @@
+[Nut sizes](https://www.boltdepot.com/fastener-information/nuts-washers/us-nut-dimensions.aspx)
