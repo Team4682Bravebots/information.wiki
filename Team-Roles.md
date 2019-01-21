@@ -18,7 +18,7 @@
 
 **Field Jobs (Reward Jobs)**
 * Diver - Drives Robot,
-* My One Job (Field Programmer),
+* My One Job (Technician),
 * Human Player - Depends on game,
 * Coach - Kyle,
 * Co-Driver (Alternate names pending), 
